@@ -1,0 +1,1 @@
+document.getElementById("bg-col").innerHTML ="I love my country pakistan <br> I like my city faislabad <br> I love my homeland"
